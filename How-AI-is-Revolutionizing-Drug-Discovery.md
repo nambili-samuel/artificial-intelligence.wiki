@@ -41,6 +41,3 @@ Although specialized tools like Enformer, Saluki, or SpliceAI address specific t
 The journey of Deep Genomics represents more than a technological breakthrough; it’s a paradigm shift in how we approach genetic diseases and RNA-based medicine. As AI systems like BigRNA continue to evolve, they’re not just speeding up the discovery process but transforming what’s possible in personalized medicine.
 
 With AI at the helm, Deep Genomics is not only advancing scientific discovery but also moving humanity closer to a future where we can address virtually any genetic condition with precisely targeted RNA therapies. As the future of medicine unfolds, AI-driven models like BigRNA will be indispensable, helping to unravel the mysteries of human biology and leading to treatments that will transform millions of lives.
-
-[![Watch Video](https://img.youtube.com/vi/sYnvCLGJX7Y/0.jpg)](https://www.youtube.com/watch?v=sYnvCLGJX7Y)
-[![Watch Video](https://img.youtube.com/vi/r03RuClruLo/0.jpg)](https://www.youtube.com/watch?v=r03RuClruLo)
