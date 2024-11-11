@@ -1,7 +1,7 @@
-Scientists have developed AI-designed DNA switches capable of precisely controlling gene expression. This breakthrough utilizes artificial intelligence to design highly specific DNA sequences that act as switches, turning genes on or off with remarkable accuracy. This technology holds immense potential for gene therapy and other biomedical applications, offering a powerful tool for manipulating genetic processes. Further research will explore its therapeutic applications and potential limitations.
-
 ![DNA](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYUCoAoMk884vs2VBpGbePYf9iZcWld0xnsAXWv0m0qpbH1mMyx-9IzkFZZ-FKi8t0BUcXXZFCPqCHcVePUPZd_1vDschkhCNw7OBaxmlL4zyR_kotDwjte-pxfPA4c5NPBUM-oT7-CCnQXjauxcW_I_l9vSBdyXzFV_pzMqBog7X3b9bCxHBOaZDFZHNr/s16000/DNA.jpg)
 *The new method could revolutionize gene therapy and biotechnology by allowing precise activation of genes in specific tissues.*
+
+Scientists have developed AI-designed DNA switches capable of precisely controlling gene expression. This breakthrough utilizes artificial intelligence to design highly specific DNA sequences that act as switches, turning genes on or off with remarkable accuracy. This technology holds immense potential for gene therapy and other biomedical applications, offering a powerful tool for manipulating genetic processes. Further research will explore its therapeutic applications and potential limitations.
 
 Researchers at [The Jackson Laboratory (JAX)](https://www.jax.org/), the Broad Institute of MIT and Harvard, and Yale University have used artificial intelligence to design thousands of new [DNA switches](https://www.google.com/search?q=DNA+switches&amp;sourceid=chrome&amp;ie=UTF-8) that can precisely control the expression of a gene in different cell types. Their new approach opens the possibility of controlling when and where genes are expressed in the body, for the benefit of human health and medical research, in ways never before possible.
 
