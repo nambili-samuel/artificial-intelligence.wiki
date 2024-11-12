@@ -10,7 +10,7 @@
 
 <p>Bridge2AI focuses on creating ethically sourced, well-annotated, and comprehensive datasets that can be used to <a href="https://www.youtube.com/watch?v=-_9iCcdCCgI" target="_blank" rel="noopener">train AI systems</a> in medicine and health sciences. This initiative "bridges" the gap between raw biomedical data and AI, fostering collaboration across disciplines such as biomedicine, data science, ethics, and engineering.</p>
 
-<p>With over $130 million in funding, Bridge2AI drives the creation of tools, methods, and guidelines that ensure data is inclusive, accurate, and useful for healthcare AI applications. Key Pillars of Bridge2AI:
+<p>With over $130 million in funding, Bridge2AI drives the creation of tools, methods, and guidelines that ensure data is inclusive, accurate, and useful for healthcare AI applications. Key pillars of Bridge2AI:
 
 <a id="user-content-key-pillars-of-bridge2ai" class="anchor" href="https://github.com/Nambili-Samuel/Artificial-Intelligence/wiki/Bridge-to-Artificial-Intelligence-(Bridge2AI)#key-pillars-of-bridge2ai" aria-label="Permalink: Key Pillars of Bridge2AI"></a>
 </div>
