@@ -24,10 +24,6 @@ Artificial intelligence (AI) holds immense promise across fields like healthcare
 4. **Educational Initiatives**  
    To empower the next generation of AI researchers, Bridge2AI promotes educational initiatives focusing on ethical, technical, and practical AI development.
 
-### Video Overviews
-
-[![Bridge2AI Overview](https://img.youtube.com/vi/-_9iCcdCCgI/0.jpg)](https://www.youtube.com/watch?v=-_9iCcdCCgI)
-
 ### Long-Term Impact
 
 Bridge2AI’s high-quality datasets can drive breakthroughs across healthcare, climate modeling, and personalized education, creating transformative and inclusive AI solutions.
