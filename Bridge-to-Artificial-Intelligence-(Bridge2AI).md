@@ -13,7 +13,7 @@
 <p>With over $130 million in funding, Bridge2AI drives the creation of tools, methods, and guidelines that ensure data is inclusive, accurate, and useful for healthcare AI applications.</p>
 
 <div class="markdown-heading">
-<h3>Key Pillars of Bridge2AI</h3>
+<h3>Key Pillars of Bridge2AI:</h3>
 <a id="user-content-key-pillars-of-bridge2ai" class="anchor" href="https://github.com/Nambili-Samuel/Artificial-Intelligence/wiki/Bridge-to-Artificial-Intelligence-(Bridge2AI)#key-pillars-of-bridge2ai" aria-label="Permalink: Key Pillars of Bridge2AI"></a>
 </div>
 
@@ -38,7 +38,4 @@
 
 <p>By focusing on data that is ethically sourced, inclusive, and accessible, Bridge2AI sets a new standard for how AI systems should be built and used. As AI continues to evolve and expand into new domains, initiatives like Bridge2AI will be crucial in ensuring AI development is guided by principles of fairness, responsibility, and inclusion.</p>
 
-<p>In a world where data fuels AI, Bridge2AI is creating a bridge between the vast potential of artificial intelligence and the ethical, inclusive, and representative data needed to make that potential a reality. This initiative accelerates AI development while ensuring AI technologies benefit everyone, paving the way for a more equitable and transformative future.</p>
-
-
-For more information, visit [Bridge2AI](https://bridge2ai.org/).
+<p>In a world where data fuels AI, Bridge2AI is creating a bridge between the vast potential of artificial intelligence and the ethical, inclusive, and representative data needed to make that potential a reality. This initiative accelerates AI development while ensuring AI technologies benefit everyone, paving the way for a more equitable and transformative future.</p> For more information, visit [Bridge2AI](https://bridge2ai.org/): https://bridge2ai.org/
