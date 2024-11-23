@@ -1,3 +1,6 @@
+
+![Bridge2AI(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuN99JHsE6gZMlpuEgnTdWrtjQVl2_epzAfjFkisYnGaKEyFQdgDOXq7RrdDRFPLNZkhnbkrVuvKjW_vI-9KzAgRDehAQmYR7x_DPtZajmUvsAdGg-XY1T63kewEInO-IMLL9tC4sLW39_LJbWgxJvEF_TZKHlcQ7NqC1hOZHSakBFcuVnk3zycx2OB3Ao/s16000/AI%20Scholars%20Program%20Application%202.jpg)
+
 The [Inspirit AI Scholars Program](https://trial.inspiritai.com/aicourse-2/) is an innovative educational initiative crafted to spark curiosity and foster understanding of artificial intelligence (AI) among high school students. By introducing participants to the fundamental concepts of AI, as well as its transformative applications across various industries, the program seeks to empower the next generation of thinkers, innovators, and problem-solvers.
 
 Founded by alumni of **Stanford University** and the **Massachusetts Institute of Technology (MIT)**—institutions renowned for their pioneering work in AI research—the program is designed to bridge the gap between academic theory and real-world practice. It achieves this by bringing together a distinguished team of instructors, mentors, and researchers hailing from some of the world's most prestigious universities and leading technology companies, including **Harvard University**, **Princeton University**, **Google**, and **Microsoft**.
