@@ -11,7 +11,7 @@ By fostering a supportive learning environment that blends theoretical explorati
 
 ## Development and Leadership
 
-The Inspirit AI Scholars Program was co-founded by **Shubham Goel**, a Stanford alumnus, and **Anant Bhardwaj**, an MIT graduate. They envisioned an accessible yet rigorous program that could bridge the gap between secondary education and the advanced AI landscape. Under their leadership, the program has grown to attract a global community of mentors and educators who are passionate about empowering students through AI.
+[The Inspirit AI Scholars Program was co-founded by **Shubham Goel**, a Stanford alumnus, and **Anant Bhardwaj**, an MIT graduate. They envisioned an accessible yet rigorous program that could bridge the gap between secondary education and the advanced AI landscape. Under their leadership, the program has grown to attract a global community of mentors and educators who are passionate about empowering students through AI.](https://trial.inspiritai.com/)
 
 ---
 
