@@ -1,0 +1,99 @@
+# Inspirit AI Scholars Program
+
+The **Inspirit AI Scholars Program** is a cutting-edge educational initiative designed to introduce high school students to the fascinating world of artificial intelligence (AI) and its real-world applications. Created by Stanford and MIT alumni, the program brings together a team of world-class instructors, mentors, and researchers from top institutions like Harvard, Princeton, and Google.
+
+With a curriculum that balances foundational learning and hands-on projects, Inspirit AI is dedicated to equipping students with the knowledge and skills to lead in a rapidly evolving technological landscape.
+
+---
+
+## Development and Leadership
+
+The Inspirit AI Scholars Program was co-founded by **Shubham Goel**, a Stanford alumnus, and **Anant Bhardwaj**, an MIT graduate. They envisioned an accessible yet rigorous program that could bridge the gap between secondary education and the advanced AI landscape. Under their leadership, the program has grown to attract a global community of mentors and educators who are passionate about empowering students through AI.
+
+---
+
+## Institutions and Faculty
+
+The program’s instructors and mentors are sourced from leading global institutions and organizations, including:
+
+- **Stanford University**
+- **Massachusetts Institute of Technology (MIT)**
+- **Harvard University**
+- **Princeton University**
+- **Google AI**
+- **Meta (formerly Facebook)**
+- **Microsoft AI Research**
+
+This interdisciplinary team comprises PhD candidates, AI researchers, and industry professionals who bring their expertise and real-world experience to the program.
+
+---
+
+## Notable Contributors
+
+Some of the key contributors include:
+
+- **Shubham Goel**: Co-founder and AI researcher, with a focus on democratizing AI education.  
+- **Dr. Anant Bhardwaj**: Co-founder and AI innovator with extensive experience in human-computer interaction and machine learning.  
+- **Dr. Lily Peng**: Guest lecturer from Google Health, specializing in AI applications in healthcare.  
+- **Dr. Fei-Fei Li**: While not directly affiliated with Inspirit AI, her work in ethical AI at Stanford is an inspiration for many of the program's initiatives.  
+
+---
+
+## Key Features of the Program
+
+### Expert-Led Curriculum
+
+The program covers a diverse range of topics, such as:
+
+- Machine learning basics  
+- Computer vision and natural language processing  
+- Reinforcement learning  
+- The intersection of AI with fields like healthcare, environmental science, and social justice  
+
+Each module is designed to introduce complex concepts in an approachable manner.
+
+### Real-World Applications
+
+Students work on impactful projects that solve real-world problems, including:
+
+- Using AI to diagnose diseases like pneumonia from X-ray images  
+- Building climate models to predict and mitigate natural disasters  
+- Developing chatbots for mental health support  
+
+### Mentorship by Experts
+
+Students receive personalized mentorship from leading AI professionals and researchers, fostering a deeper understanding of AI applications and career opportunities.
+
+### Ethics and Responsibility
+
+The program emphasizes ethical AI practices, inspired by pioneers like **Dr. Timnit Gebru**, an advocate for fairness in AI. Scholars are encouraged to consider the societal impact of their AI projects, ensuring responsible innovation.
+
+### Collaboration and Networking
+
+Participants join a global cohort of like-minded peers, creating a network of future innovators. Mentorship by professionals from **Google DeepMind**, **OpenAI**, and other leading firms provides students with invaluable industry insights.
+
+---
+
+## Alumni Achievements
+
+The Inspirit AI Scholars Program has produced alumni who have gone on to:
+
+- Conduct advanced research at universities such as Stanford and MIT  
+- Win prestigious science competitions, including the **Regeneron Science Talent Search**  
+- Intern at top-tier companies like Google, Amazon, and NVIDIA  
+- Publish research papers in peer-reviewed journals  
+- Launch AI-driven startups addressing global challenges  
+
+Notable alumni projects include AI solutions for detecting fake news, optimizing urban traffic flow, and advancing early cancer detection.
+
+---
+
+## Applications
+
+The Inspirit AI Scholars Program is open to high school students aged 14–18, regardless of prior coding or AI experience. **Scholarships and financial aid** are available to ensure accessibility for students from diverse backgrounds. Applicants should have a keen interest in technology and a desire to learn how AI can shape the future.
+
+---
+
+By connecting high school students with experts from the world's top institutions and organizations, the **Inspirit AI Scholars Program** provides an unparalleled educational experience. It not only teaches students the fundamentals of AI but also inspires them to create solutions for some of the most pressing challenges facing the world today.
+
+For young innovators eager to explore AI and its limitless possibilities, Inspirit AI offers a transformative journey—one that equips them with the tools to lead in a technology-driven future.
