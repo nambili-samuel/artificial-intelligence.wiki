@@ -1,8 +1,11 @@
-# Inspirit AI Scholars Program
+The [Inspirit AI Scholars Program](https://trial.inspiritai.com/aicourse-2/) is an innovative educational initiative crafted to spark curiosity and foster understanding of artificial intelligence (AI) among high school students. By introducing participants to the fundamental concepts of AI, as well as its transformative applications across various industries, the program seeks to empower the next generation of thinkers, innovators, and problem-solvers.
 
-The **Inspirit AI Scholars Program** is a cutting-edge educational initiative designed to introduce high school students to the fascinating world of artificial intelligence (AI) and its real-world applications. Created by Stanford and MIT alumni, the program brings together a team of world-class instructors, mentors, and researchers from top institutions like Harvard, Princeton, and Google.
+Founded by alumni of **Stanford University** and the **Massachusetts Institute of Technology (MIT)**—institutions renowned for their pioneering work in AI research—the program is designed to bridge the gap between academic theory and real-world practice. It achieves this by bringing together a distinguished team of instructors, mentors, and researchers hailing from some of the world's most prestigious universities and leading technology companies, including **Harvard University**, **Princeton University**, **Google**, and **Microsoft**.
 
-With a curriculum that balances foundational learning and hands-on projects, Inspirit AI is dedicated to equipping students with the knowledge and skills to lead in a rapidly evolving technological landscape.
+The program’s curriculum strikes a unique balance between foundational learning and hands-on experiential projects. This approach ensures that students not only grasp the technical and mathematical underpinnings of AI but also understand how to apply these principles to address real-world challenges. Through collaborative problem-solving, personalized mentorship, and access to cutting-edge tools, participants gain insights into AI’s role in areas such as healthcare, environmental science, social justice, and more.
+
+By fostering a supportive learning environment that blends theoretical exploration with practical application, Inspirit AI equips students with the skills, knowledge, and ethical awareness necessary to lead and innovate in a rapidly evolving technological era. The program is more than an educational experience; it’s a transformative journey that inspires young minds to envision and shape the future of AI.
+
 
 ---
 
