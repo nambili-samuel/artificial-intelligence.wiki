@@ -2,6 +2,7 @@
 
 
 The [Inspirit AI Scholars Program](https://trial.inspiritai.com/aicourse-2/) is an innovative educational initiative crafted to spark curiosity and foster understanding of artificial intelligence (AI) among high school students. By introducing participants to the fundamental concepts of AI, as well as its transformative applications across various industries, the program seeks to empower the next generation of thinkers, innovators, and problem-solvers.
+![Stand Out in College Admissions - Certificate](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTBw9rNsGbHwGGa_WqYz8r-Q81i8Z_llRQCTGbE9MLv2T3V4-P3Id31Dw-lalMKJ4_RqiJBSKs2XJFG0KYY7bvljzY388lnV8ljhqrzbTBtsCaRiY692LLk6t0dkqjMuB9S73BPnHc9sYqtBHKxnqZsQvp8j5qTlLZ2tkra-8g5tI5Coujx2iCvsDruC2Z/s16000/stand+out+in+college+admissions+-+certificate.png)
 
 Founded by alumni of **Stanford University** and the **Massachusetts Institute of Technology (MIT)**—institutions renowned for their pioneering work in AI research—the program is designed to bridge the gap between academic theory and real-world practice. It achieves this by bringing together a distinguished team of instructors, mentors, and researchers hailing from some of the world's most prestigious universities and leading technology companies, including **Harvard University**, **Princeton University**, **Google**, and **Microsoft**.
 
