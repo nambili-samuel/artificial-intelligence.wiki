@@ -31,7 +31,11 @@ The program’s instructors and mentors are sourced from leading global institut
 - **Meta (formerly Facebook)**
 - **Microsoft AI Research**
 
-This interdisciplinary team comprises PhD candidates, AI researchers, and industry professionals who bring their expertise and real-world experience to the program.
+This interdisciplinary team is made up of PhD candidates, AI researchers, and seasoned industry professionals, each bringing a unique blend of expertise and real-world experience to the program. PhD candidates contribute cutting-edge research insights, offering students a glimpse into the forefront of AI innovation. These scholars provide an academic foundation, sharing advanced knowledge in areas such as machine learning, natural language processing, computer vision, and ethical considerations in AI.
+
+AI researchers enrich the program with their specialized understanding of algorithm development, data science, and experimental applications of artificial intelligence. Their contributions ensure that the program remains aligned with the latest trends and breakthroughs in the field, allowing students to learn concepts that are highly relevant and forward-looking.
+
+Industry professionals bring a practical dimension to the curriculum, showcasing how AI is applied to solve real-world challenges in diverse sectors such as healthcare, finance, technology, and entertainment. By sharing their hands-on experiences and career insights, they help students connect theoretical knowledge to practical applications, inspiring them to envision their own paths in the evolving AI landscape. Together, this dynamic team creates a holistic learning environment where students gain a well-rounded understanding of AI's technical, ethical, and societal implications. 
 
 ---
 
