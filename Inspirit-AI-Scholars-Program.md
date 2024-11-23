@@ -11,7 +11,11 @@ By fostering a supportive learning environment that blends theoretical explorati
 
 ## Development and Leadership
 
-[The Inspirit AI Scholars Program was co-founded by **Shubham Goel**, a Stanford alumnus, and **Anant Bhardwaj**, an MIT graduate. They envisioned an accessible yet rigorous program that could bridge the gap between secondary education and the advanced AI landscape. Under their leadership, the program has grown to attract a global community of mentors and educators who are passionate about empowering students through AI.](https://trial.inspiritai.com/)
+The Inspirit AI Scholars Program was co-founded by Shubham Goel, a Stanford alumnus known for his expertise in technology and innovation, and Anant Bhardwaj, an accomplished MIT graduate with a deep understanding of artificial intelligence and its potential impact on education. With their combined academic and professional experiences, they envisioned creating a transformative learning experience that would demystify AI for high school students and make it both accessible and impactful.
+
+Their mission was to bridge the gap between the foundational knowledge typically offered at the secondary education level and the cutting-edge advancements driving the field of artificial intelligence. To achieve this, they designed a curriculum that balances theoretical rigor with hands-on projects, allowing students to engage with AI tools and concepts in meaningful ways.
+
+Under their visionary leadership, the Inspirit AI Scholars Program has evolved into a globally recognized initiative, attracting a diverse community of mentors, educators, and industry experts from prestigious institutions such as Stanford, MIT, and Google. These mentors are united by a shared passion for empowering young minds, fostering curiosity, and equipping students with the skills and confidence to explore AI's real-world applications. Today, the program serves as a launchpad for the next generation of innovators, providing students from all over the world with the knowledge and inspiration to shape the future of technology.
 
 ---
 
