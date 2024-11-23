@@ -19,7 +19,7 @@ Under their visionary leadership, the Inspirit AI Scholars Program has evolved i
 
 ---
 
-## Institutions and Faculty
+## Institutions 
 
 The program’s instructors and mentors are sourced from leading global institutions and organizations, including:
 
