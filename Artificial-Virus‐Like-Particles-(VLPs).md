@@ -1,8 +1,6 @@
-# Advancements in AI for Medical Research
-
 ![AI and Virus-Like Particles](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrUxVe-IzpEwuZsmd3V4HKPRNsdMAYTW6U0zV7ADulALJGyMDowIy1b6rmRZvuyADCauNuTDu4ouVSi2eQr46iUsFV5CwNBPpxcKu9om1KApQdiT5agi2tDhJ3gKfTONNecU43DkyN4oAf7XV6HJ_jwPhvfAv_NxtIr3ijdlTiDFoStgAMmZUX0X-DFAL4/s16000/download.jpeg)
 
-# Advancements in AI for Medical Research: Artificial Virus-Like Particles (VLPs)
+## Advancements in AI for Medical Research
 
 Recent advancements in artificial intelligence (AI) have significantly impacted medical research, particularly in the design and application of virus analogues for therapeutic purposes. Researchers at Pohang University of Science and Technology (POSTECH) in South Korea, in collaboration with Nobel laureate David Baker, have developed a method to create artificial virus-like particles (VLPs) using AI. These VLPs are engineered to mimic the structure of pathogenic viruses, enabling them to deliver therapeutic agents directly into patients' cells.
 
