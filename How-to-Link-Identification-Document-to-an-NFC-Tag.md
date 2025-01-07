@@ -33,10 +33,19 @@ For this tutorial, we'll use the **ACR122U** NFC reader/writer. This is a widely
 Ensure you have **Python** installed on your system. We will also be using the `nfcpy` library to interact with the NFC device, so make sure Python is correctly set up.
 
 ### Install nfcpy Library
-In this function, we create an instance of ContactlessFrontend in Python to communicate with the NFC reader. The connect method is used to establish a connection with the NFC tag, and we read the data if the tag supports NDEF (NFC Data Exchange Format).
+In this function, we create an instance of ContactlessFrontend in Python to communicate with the NFC reader. The connect method is used to establish a connection with the NFC tag, and we read the data if the tag supports NDEF (NFC Data Exchange Format). You can install the `nfcpy` library using **pip**: _pip install nfcpy_.
 
-You can install the `nfcpy` library using **pip**: pip install nfcpy!
+### Step 1: Reading the NFC Tag
+First, we'll write a function to read data from an NFC tag. This requires using the nfcpy library to interact with the NFC reader.
 
+###Step 2: Parsing the JSON File
+Next, we'll parse the JSON file that contains the data for the passport or ID card. This file should be in a format that can be easily written to the NFC tag.
+
+###Step 3: Writing Data to the NFC Tag
+Finally, we'll write the parsed data to the NFC tag using the nfcpy library. We'll create an NDEF record and write it to the tag.
+
+
+Here is the full complete code:
 ```bash
 import json
 import nfc
