@@ -22,9 +22,9 @@ In this guide, we'll walk through the process of linking a national passport or 
 ## Prerequisites
 Before we start, make sure you have the following:
 
-1.NFC Reader/Writer Hardware: For this tutorial, we'll use the ACR122U NFC reader/writer.
-1.Python Environment: Ensure you have Python installed on your system.
-1.nfcpy Library: Install the nfcpy library using pip.
+- NFC Reader/Writer Hardware: For this tutorial, we'll use the ACR122U NFC reader/writer.
+- Python Environment: Ensure you have Python installed on your system.
+- nfcpy Library: Install the nfcpy library using pip.
 
 ### NFC Reader/Writer Hardware
 For this tutorial, we'll use the **ACR122U** NFC reader/writer. This is a widely supported, affordable device suitable for reading and writing NFC tags.
