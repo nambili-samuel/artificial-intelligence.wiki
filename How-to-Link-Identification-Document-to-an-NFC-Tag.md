@@ -36,3 +36,14 @@ Ensure you have **Python** installed on your system. We will also be using the `
 You can install the `nfcpy` library using **pip**:
 ```bash
 pip install nfcpy
+
+```bash
+import nfc
+
+def read_nfc_tag():
+    clf = nfc.ContactlessFrontend('usb')
+    tag = clf.connect(rdwr={'on-connect': lambda tag: False})
+    return tag.ndef.message if tag.ndef else None
+
+tag_data = read_nfc_tag()
+print("Current NFC Tag Data:", tag_data)
