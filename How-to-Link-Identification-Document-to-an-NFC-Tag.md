@@ -20,8 +20,11 @@ Linking an identification document to an NFC tag offers many benefits, such as e
 In this guide, we'll walk through the process of linking a national passport or ID card to an NFC tag using a programmable language, Python. This involves reading the NFC tag, parsing a JSON file containing the passport or ID card data, and writing that data to the NFC tag using NFC writer hardware. We'll be using the [nfcpy library](https://nfcpy.readthedocs.io/en/latest/) and NFC reader/writer hardware like the [ ACR122U](https://www.acs.com.hk/en/products/3/acr122u-usb-nfc-reader/).
 
 ## Prerequisites
-
 Before we start, make sure you have the following:
+
+1.** NFC Reader/Writer Hardware:** For this tutorial, we'll use the ACR122U NFC reader/writer.
+1. **Python Environment: **Ensure you have Python installed on your system.
+1. **nfcpy Library:** Install the nfcpy library using pip.
 
 ### NFC Reader/Writer Hardware
 For this tutorial, we'll use the **ACR122U** NFC reader/writer. This is a widely supported, affordable device suitable for reading and writing NFC tags.
