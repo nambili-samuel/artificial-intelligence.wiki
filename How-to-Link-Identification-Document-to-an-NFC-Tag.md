@@ -37,7 +37,7 @@ You can install the `nfcpy` library using **pip**:
 ```bash
 pip install nfcpy
 
-```bash
+
 import nfc
 
 def read_nfc_tag():
