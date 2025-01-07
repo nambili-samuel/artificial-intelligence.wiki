@@ -37,6 +37,7 @@ You can install the `nfcpy` library using **pip**:
 ```bash
 pip install nfcpy
 
+In this function, we create an instance of ContactlessFrontend in Python to communicate with the NFC reader. The connect method is used to establish a connection with the NFC tag, and we read the data if the tag supports NDEF (NFC Data Exchange Format).
 
 import nfc
 
