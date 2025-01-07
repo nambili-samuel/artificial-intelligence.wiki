@@ -33,12 +33,10 @@ For this tutorial, we'll use the **ACR122U** NFC reader/writer. This is a widely
 Ensure you have **Python** installed on your system. We will also be using the `nfcpy` library to interact with the NFC device, so make sure Python is correctly set up.
 
 ### Install nfcpy Library
-You can install the `nfcpy` library using **pip**:
-```bash
-pip install nfcpy
-
 In this function, we create an instance of ContactlessFrontend in Python to communicate with the NFC reader. The connect method is used to establish a connection with the NFC tag, and we read the data if the tag supports NDEF (NFC Data Exchange Format).
 
+You can install the `nfcpy` library using **pip**:
+```bash
 import nfc
 
 def read_nfc_tag():
