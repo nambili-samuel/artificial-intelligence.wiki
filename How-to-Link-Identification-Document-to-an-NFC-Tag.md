@@ -37,6 +37,7 @@ In this function, we create an instance of ContactlessFrontend in Python to comm
 
 ```bash
 pip install nfcpy
+```bash
 
 You can install the `nfcpy` library using **pip**:
 ```bash
