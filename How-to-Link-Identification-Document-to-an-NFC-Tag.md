@@ -4,6 +4,7 @@ In the digital age, securing and managing identification documents is becoming m
 
 The first step in the process is selecting a suitable NFC tag. These small, inexpensive tags come in a variety of formats such as stickers, keychains, or cards. Choose one that suits your needs in terms of size and compatibility with your devices, like smartphones or NFC readers.
 
+![NFC Technology](https://www.mobbeel.com/wp-content/uploads/2022/05/Datos-NFC.png)
 Next, you will need an NFC writer, which is a device that allows you to write data to the NFC tag. Many smartphones have built-in NFC writing capabilities, but you can also use dedicated NFC writer hardware. Once you have the right tool, ensure your phone or device is equipped with an NFC app that allows writing to NFC tags.
 
 Now, you can move on to preparing the identification document. Depending on the use case, you may want to store a reference to the document or the document itself in a digital format, such as a scanned copy or a link to an online database where the document is stored securely. Ensuring that the data you are storing on the NFC tag is secure and protected is crucial, as the aim is to increase security against potential cyber threats.
