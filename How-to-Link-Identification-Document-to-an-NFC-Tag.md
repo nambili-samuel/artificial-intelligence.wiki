@@ -38,15 +38,33 @@ In this function, we create an instance of ContactlessFrontend in Python to comm
 You can install the `nfcpy` library using **pip**: pip install nfcpy!
 
 ```bash
+import json
 import nfc
+import ndef
 
 def read_nfc_tag():
     clf = nfc.ContactlessFrontend('usb')
     tag = clf.connect(rdwr={'on-connect': lambda tag: False})
     return tag.ndef.message if tag.ndef else None
 
+def parse_json_file(file_path):
+    with open(file_path, 'r') as file:
+        data = json.load(file)
+    return data
+
+def write_nfc_tag(data):
+    clf = nfc.ContactlessFrontend('usb')
+    tag = clf.connect(rdwr={'on-connect': lambda tag: False})
+    if tag.ndef:
+        records = [ndef.TextRecord(text=json.dumps(data))]
+        tag.ndef.message = records
+
+# Example usage
 tag_data = read_nfc_tag()
 print("Current NFC Tag Data:", tag_data)
 
-Step 2: Parsing the JSON File
-Next, we'll parse the JSON file that contains the data for the passport or ID card. This file should be in a format that can be easily written to the NFC tag.
+passport_data = parse_json_file('passport.json')
+print("Passport Data to Write:", passport_data)
+
+write_nfc_tag(passport_data)
+print("Data written to NFC tag successfully.")
