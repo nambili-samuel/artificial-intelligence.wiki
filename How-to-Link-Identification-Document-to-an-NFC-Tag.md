@@ -47,3 +47,6 @@ def read_nfc_tag():
 
 tag_data = read_nfc_tag()
 print("Current NFC Tag Data:", tag_data)
+
+Step 2: Parsing the JSON File
+Next, we'll parse the JSON file that contains the data for the passport or ID card. This file should be in a format that can be easily written to the NFC tag.
