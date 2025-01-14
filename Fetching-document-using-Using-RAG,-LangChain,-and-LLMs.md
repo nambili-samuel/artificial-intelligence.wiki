@@ -1,4 +1,4 @@
-# Documents Using RAG, LangChain, and LLMs
+
 
 ![Thumbnail](https://media.licdn.com/dms/image/v2/D5612AQGnuid-nR0Oyg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700412265266?e=2147483647&v=beta&t=ZPbPee8PXhnm55i2PaulMAhgQmziYcGI5VqA61CJwHU)
 
@@ -98,9 +98,21 @@ The following required libraries are not preinstalled in the Skills Network Labs
 
 Note: The version has been pinned here to specify the version. It's recommended that you do this as well. Even though the library will be updated in the future, the library could still support this lab work.
 
-This might take approximately 3-5 minutes.
+The document, which is provided in a TXT format, outlines some company policies and serves as an example data set for the project. This is the load step in Indexing. LangChain is used to split the document and create chunks. It helps you divide a long story (document) into smaller parts, which are called chunks, so that it's easier to handle.
 
-As `%%capture` is used to capture the installation, you won't see the output process. But once the installation is done, you will see a number beside the cell.
+For the splitting process, the goal is to ensure that each segment is as extensive as if you were to count to a certain number of characters and meet the split separator. This certain number is called chunk size. Let's set 1000 as the chunk size in this project. Though the chunk size is 1000, the splitting is happening randomly. This is an issue with LangChain. CharacterTextSplitter uses \n\n as the default split separator. You can change it by adding the separator parameter in the CharacterTextSplitter function; for example, separator="\n".
+
+###Embedding and Storing
+In this step, you're taking the pieces of the story, your "chunks," converting the text into numbers, and making them easier for your computer to understand and remember by using a process called "embedding." Think of embedding like giving each chunk its own special code. This code helps the computer quickly find and recognize each chunk later on.
+
+You do this embedding process during a phase called "Indexing." The reason why is to make sure that when you need to find specific information or details within your larger document, the computer can do so swiftly and accurately. The following code creates a default embedding model from Hugging Face and ingests them to Chromadb. As `%%capture` is used to capture the installation, you won't see the output process. But once the installation is done, you will see a number beside the cell. 
+
+###Other Contributors
+**Sina Nazeri:** I am grateful to have had the opportunity to work as a Research Associate, Ph.D., and IBM Data Scientist. Through my work, I have gained experience in unraveling complex data structures to extract insights and provide valuable guidance.
+
+**Wojciech Fulmyk:** As a data scientist at the Ecosystems Skills Network at IBM and a Ph.D. candidate in Economics at the University of Calgary, I bring a wealth of experience in unraveling complex problems through the lens of data. What sets me apart is my ability to seamlessly merge technical expertise with effective communication, translating intricate data findings into actionable insights for stakeholders at all levels.
+
+Importing Required Libraries It is recommended that you import all required libraries in one place (here):
 
 ```python
 %%capture
