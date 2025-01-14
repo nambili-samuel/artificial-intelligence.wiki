@@ -2,17 +2,25 @@
 
 ![Thumbnail](https://media.licdn.com/dms/image/v2/D5612AQGnuid-nR0Oyg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700412265266?e=2147483647&v=beta&t=ZPbPee8PXhnm55i2PaulMAhgQmziYcGI5VqA61CJwHU)
 
-Imagine it's your first day at an exciting new job at a fast-growing tech company, Innovatech. You're filled with a mix of anticipation and nerves, eager to make a great first impression and contribute to your team. As you find your way to your desk, decorated with a welcoming note and some company swag, you can't help but feel a surge of pride. This is the moment you've been working towards, and it's finally here.
+To effectively manage and retrieve information from scattered documents, you can leverage Large Language Models (LLMs), LangChain, and Retrieval-Augmented Generation (RAG). This guide outlines the steps to set up such a system. Start by understanding the role of LLMs in document processing. These models include OpenAI's GPT, IBM's Watson AI services, and cloud infrastructure. are capable of reading, comprehending, and generating human-like text. 
 
-Your manager, Alex, greets you with a warm smile. "Welcome aboard! We're thrilled to have you with us. I have sent you a folder. Inside this folder, you'll find everything you need to get up to speed on our company policies, culture, and the projects your team is working on. Please keep them private."
+LLMs can summarize documents, extract key information, and answer questions based on the content. LangChain acts as a framework to manage and extend the functionality of LLMs, enabling you to create structured workflows like chaining prompts, integrating external data sources, and managing interactions.
 
-You thank Alex and open the folder, only to be greeted by a mountain of documents. Manuals, guidelines, technical documents, project summaries, and more await you. It's overwhelming. You think to yourself, "How am I supposed to absorb all of this information in a short time? And they are private and I cannot just upload it to GPT to summarize them."
+To handle scattered documents, implement a Retrieval-Augmented Generation (RAG) system. RAG enhances the capabilities of LLMs by combining them with an external knowledge base. Instead of relying solely on the model's internal knowledge, RAG retrieves relevant data from a repository of documents to provide more accurate and contextually relevant answers.
 
-"Why not create an agent to read and summarize them for you, and then you can just ask it?" your colleague, Jordan, suggests with an encouraging grin. You're intrigued, but uncertain; the world of large language models (LLMs) is one that you've only scratched the surface of. Sensing your hesitation, Jordan elaborates, "Imagine having a personal assistant who's not only exceptionally fast at reading but can also understand and condense the information into easy-to-digest summaries. That's what an LLM can do for you, especially when enhanced with LangChain and Retrieval-Augmented Generation (RAG) technology."
+Begin by organizing your documents into a structured format. Convert them into machine-readable text, such as plain text, PDFs, or other compatible formats. Use tools to extract and preprocess the text, removing unnecessary elements like headers and footers to ensure clean data.
 
-"But, how do I get started? And how long will it take to set up something like that?" you ask. Jordan says, "Let's dive into a project that will not only help you tackle this immediate challenge but also equip you with a skill set that's becoming indispensable in this field."
+Once the data is prepared, load it into a vector database such as Pinecone, Weaviate, or FAISS. These databases store embeddings—numerical representations of your text—allowing for efficient similarity searches. Generate embeddings using a model like OpenAI's embedding API or SentenceTransformers. Each document or chunk of text will be stored alongside its embedding in the database.
 
-So, this project steps you through the fascinating world of LLMs and RAG, starting from the basics of what these technologies are, to building a practical application that can read and summarize documents for you. By the end of this tutorial, you have a working tool capable of processing the pile of documents on your desk, allowing you to focus on making meaningful contributions to your projects sooner.
+Integrate the vector database with LangChain to enable retrieval. LangChain provides utilities to query the database, retrieve relevant chunks of text, and feed them to an LLM. Create a pipeline where a user query triggers a search in the vector database, retrieves the most relevant documents, and combines them with the user input to form a prompt for the LLM.
+
+Design your prompt engineering strategy to ensure high-quality outputs. This involves structuring prompts to include retrieved data and clarifying the task for the LLM, such as summarizing, answering questions, or extracting specific details. Test and iterate to refine the prompts for better results.
+
+To build the system, use LangChain's modules for document loading, vector store interaction, and LLM querying. Start with a small-scale implementation to test functionality, and gradually scale up by adding more documents and refining the retrieval pipeline.
+
+Once the system is set up, you can query your repository of documents in natural language. The system retrieves the most relevant information and provides concise, accurate answers, summaries, or explanations, depending on the task. This approach streamlines the process of accessing critical information from large collections of documents.
+
+By following these steps, you can efficiently store and retrieve information, making scattered documents easy to manage and access using modern AI tools.
 
 ## Table of Contents
 
@@ -121,3 +129,25 @@ As `%%capture` is used to capture the installation, you won't see the output pro
 !pip install "sentence-transformers==2.5.1"
 !pip install "chromadb==0.4.24"
 !pip install "wget==3.2"
+
+# You can use this section to suppress warnings generated by your code:
+def warn(*args, **kwargs):
+    pass
+import warnings
+warnings.warn = warn
+warnings.filterwarnings('ignore')
+
+from langchain.document_loaders import TextLoader
+from langchain.text_splitter import CharacterTextSplitter
+from langchain.vectorstores import Chroma
+from langchain.embeddings import HuggingFaceEmbeddings
+from langchain.chains import RetrievalQA
+from langchain.prompts import PromptTemplate
+from langchain.chains import ConversationalRetrievalChain
+from langchain.memory import ConversationBufferMemory
+
+from ibm_watsonx_ai.foundation_models import Model
+from ibm_watsonx_ai.metanames import GenTextParamsMetaNames as GenParams
+from ibm_watsonx_ai.foundation_models.utils.enums import ModelTypes, DecodingMethods
+from ibm_watson_machine_learning.foundation_models.extensions.langchain import WatsonxLLM
+import wget
