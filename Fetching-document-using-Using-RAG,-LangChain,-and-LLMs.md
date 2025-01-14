@@ -1,4 +1,4 @@
-# Documents Using RAG, LangChain, and LLMs
+![Thumbnail](https://learnopencv.com/wp-content/uploads/2024/04/rag-with-llms-1.gif)
 
 Imagine it's your first day at an exciting new job at a fast-growing tech company, Innovatech. You're filled with a mix of anticipation and nerves, eager to make a great first impression and contribute to your team. As you find your way to your desk, decorated with a welcoming note and some company swag, you can't help but feel a surge of pride. This is the moment you've been working towards, and it's finally here.
 
