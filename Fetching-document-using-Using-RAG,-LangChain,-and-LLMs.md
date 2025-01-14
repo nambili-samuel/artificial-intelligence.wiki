@@ -1,3 +1,5 @@
+# Documents Using RAG, LangChain, and LLMs
+
 ![Thumbnail](https://learnopencv.com/wp-content/uploads/2024/04/rag-with-llms-1.gif)
 
 Imagine it's your first day at an exciting new job at a fast-growing tech company, Innovatech. You're filled with a mix of anticipation and nerves, eager to make a great first impression and contribute to your team. As you find your way to your desk, decorated with a welcoming note and some company swag, you can't help but feel a surge of pride. This is the moment you've been working towards, and it's finally here.
@@ -40,7 +42,7 @@ So, this project steps you through the fascinating world of LLMs and RAG, starti
 
 ### What is RAG?
 
-One of the most powerful applications enabled by LLMs is sophisticated question-answering (Q&A) chatbots. These are applications that can answer questions about specific source information. These applications use a technique known as [Retrieval-Augmented Generation](https://python.langchain.com/docs/how_to/#document-loaders) (RAG). RAG is a technique for augmenting LLM knowledge with additional data, which can be your own data.
+One of the most powerful applications enabled by LLMs is sophisticated question-answering (Q&A) chatbots. These are applications that can answer questions about specific source information. These applications use a technique known as Retrieval-Augmented Generation (RAG). RAG is a technique for augmenting LLM knowledge with additional data, which can be your own data.
 
 LLMs can reason about wide-ranging topics, but their knowledge is limited to public data up to the specific point in time that they were trained. If you want to build AI applications that can reason about private data or data introduced after a model’s cut-off date, you must augment the knowledge of the model with the specific information that it needs. The process of bringing the appropriate information and inserting it into the model prompt is known as RAG.
 
@@ -55,66 +57,58 @@ A typical RAG application has two main components:
 
 The most common full sequence from raw data to answer looks like the following examples.
 
+#### Indexing
+
+1. **Load**: First, you must load your data. This is done with DocumentLoaders.
+2. **Split**: Text splitters break large Documents into smaller chunks. This is useful both for indexing data and for passing it into a model because large chunks are harder to search and won’t fit in a model’s finite context window.
+3. **Store**: You need somewhere to store and index your splits so that they can later be searched. This is often done using a VectorStore and Embeddings model.
+
+![Indexing](https://python.langchain.com/assets/images/rag_indexing-8160f90a90a33253d0154659cf7d453f.png)
+
+#### Retrieval and Generation
+
+1. **Retrieve**: Given a user input, relevant splits are retrieved from storage using a retriever.
+2. **Generate**: A ChatModel / LLM produces an answer using a prompt that includes the question and the retrieved data.
+
+![Retrieval and Generation](https://python.langchain.com/assets/images/rag_retrieval_generation-1046a4668d6bb08786ef73c56d4f228a.png)
+
 ## Objectives
 
-[Add objectives here]
+After completing this lab, you will be able to:
+
+- Master the technique of splitting and embedding documents into formats that LLMs can efficiently read and interpret.
+- Know how to access and utilize different LLMs from IBM watsonx.ai, selecting the optimal model for their specific document processing needs.
+- Implement different retrieval chains from LangChain, tailoring the document retrieval process to support various purposes.
+- Develop an agent that uses integrated LLM, LangChain, and RAG technologies for interactive and efficient document retrieval and summarization, making conversation have memory.
 
 ## Setup
 
+For this lab, you are going to use the following libraries:
+
+- `ibm-watsonx-ai` for using LLMs from IBM's watsonx.ai
+- `LangChain` for using its different chain and prompt functions
+- `Hugging Face` and `Hugging Face Hub` for their embedding methods for processing text data
+- `SentenceTransformers` for transforming sentences into high-dimensional vectors
+- `Chroma DB` for efficient storage and retrieval of high-dimensional text vector data
+- `wget` for downloading files from remote systems
+
 ### Installing Required Libraries
 
-[Add installation steps here]
+The following required libraries are not preinstalled in the Skills Network Labs environment. You must run the following cell to install them:
 
-### Importing Required Libraries
+Note: The version has been pinned here to specify the version. It's recommended that you do this as well. Even though the library will be updated in the future, the library could still support this lab work.
 
-[Add import steps here]
+This might take approximately 3-5 minutes.
 
-## Preprocessing
+As `%%capture` is used to capture the installation, you won't see the output process. But once the installation is done, you will see a number beside the cell.
 
-### Load the Document
-
-[Add document loading steps here]
-
-### Splitting the Document into Chunks
-
-[Add document splitting steps here]
-
-## Embedding and Storing
-
-[Add embedding and storing steps here]
-
-## LLM Model Construction
-
-[Add model construction steps here]
-
-## Integrating LangChain
-
-[Add LangChain integration steps here]
-
-## Dive Deeper
-
-### Using Prompt Template
-
-[Add prompt template steps here]
-
-### Make the Conversation Have Memory
-
-[Add memory steps here]
-
-### Wrap Up and Make it an Agent
-
-[Add agent wrapping steps here]
-
-## Exercises
-
-### Exercise 1: Work on Your Own Document
-
-[Add exercise 1 steps here]
-
-### Exercise 2: Return the Source from the Document
-
-[Add exercise 2 steps here]
-
-### Exercise 3: Use Another LLM Model
-
-[Add exercise 3 steps here]
+```python
+%%capture
+!pip install "ibm-watsonx-ai==0.2.6"
+!pip install "langchain==0.1.16" 
+!pip install "langchain-ibm==0.1.4"
+!pip install "huggingface==0.0.1"
+!pip install "huggingface-hub==0.21.4"
+!pip install "sentence-transformers==2.5.1"
+!pip install "chromadb==0.4.24"
+!pip install "wget==3.2"
