@@ -1,5 +1,3 @@
-# Object Detection with Faster R-CNN: A Biomedical Application Guide
-
 In today’s era of rapid technological advancement, the integration of artificial intelligence (AI) into biomedical sciences has opened up a plethora of possibilities. As part of my training and workshop **“AI and ML in Biomedical Sciences: A Workshop for iBest 2024, Part 2: Neural Networks, Computer Vision, and NLP with a Focus on Biomedical Applications,”** I had the opportunity to dive deep into the world of computer vision. This guide documents one of the exciting projects I worked on: implementing object detection using **Faster R-CNN**.
 
 ---
@@ -22,8 +20,7 @@ This hands-on project allowed me to solidify my understanding of object detectio
 
 ---
 
-## Step-by-Step Implementation
-
+## Step-by-Step 
 ### 1. Environment Setup
 To ensure smooth execution, I created a Python virtual environment and installed the necessary libraries, including PyTorch and torchvision. This isolated environment helped manage dependencies and avoid conflicts.
 
@@ -45,3 +42,6 @@ def load_model():
     model = models.detection.fasterrcnn_resnet50_fpn(pretrained=True)
     model.eval()  # Set the model to evaluation mode
     return model
+
+### 3. Preprocessing Images
+Images must be converted into tensors before being fed into the model. I used the transforms module to normalize and convert images into the required format.
