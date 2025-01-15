@@ -35,6 +35,29 @@ To ensure smooth execution, I created a Python virtual environment and installed
 ### 2. Loading the Model
 Faster R-CNN is available as a pre-trained model in the torchvision library. By setting it to evaluation mode, we ensure it doesn’t perform gradient updates, optimizing inference time.
 
+### 3. Preprocessing Images
+Images must be converted into tensors before being fed into the model. I used the transforms module to normalize and convert images into the required format.
+
+### 4. Detecting Objects
+The model returns predictions for bounding boxes, labels, and confidence scores. I filtered the results to display only those above a certain threshold (e.g., 50% confidence).
+
+### 5. Visualizing Results
+Using the PIL library, I annotated the image with bounding boxes and labels. Matplotlib was used to display the final result. This project provided valuable insights into:
+
+* **Pre-trained models:** Leveraging pre-trained networks like Faster R-CNN for object detection.
+* **Thresholding:** Filtering predictions based on confidence scores ensures high-quality outputs.
+* **Biomedical Applications:** Techniques like these can be adapted to analyze radiology images, detect cell anomalies, and much more.
+
+In biomedical imaging, object detection is a cornerstone technology. Faster R-CNN can:
+
+* Detect cells, tissues, and anomalies in medical images.
+* Assist in disease diagnosis by identifying patterns or features in X-rays and MRIs.
+* Aid researchers in automating tedious processes like cell counting or tracking changes in clinical trials.
+
+This project was a fascinating exploration into the potential of AI for solving real-world problems. As part of the iBest 2024 workshop, it highlighted how machine learning and computer vision are transforming the biomedical field. With tools like Faster R-CNN, we are one step closer to developing systems that can revolutionize healthcare and improve patient outcomes.
+
+If you’re interested in learning more about the workshop or the code, feel free to reach out or explore the project repository!
+
 ```python
 from torchvision import models
 
@@ -43,5 +66,34 @@ def load_model():
     model.eval()  # Set the model to evaluation mode
     return model
 
-### 3. Preprocessing Images
-Images must be converted into tensors before being fed into the model. I used the transforms module to normalize and convert images into the required format.
+from torchvision import transforms
+from PIL import Image
+
+def preprocess_image(image_path):
+    transform = transforms.Compose([
+        transforms.ToTensor()
+    ])
+    image = Image.open(image_path).convert("RGB")
+    return transform(image), image
+
+import torch
+
+def detect_objects(model, image_tensor, threshold=0.5):
+    with torch.no_grad():
+        predictions = model([image_tensor])
+        
+    boxes = predictions[0]['boxes']
+    labels = predictions[0]['labels']
+    scores = predictions[0]['scores']
+    
+    # Filter predictions by threshold
+    filtered_boxes, filtered_labels, filtered_scores = [], [], []
+    for box, label, score in zip(boxes, labels, scores):
+        if score >= threshold:
+            filtered_boxes.append(box)
+            filtered_labels.append(label)
+            filtered_scores.append(score)
+    
+    return filtered_boxes, filtered_labels, filtered_scores
+
+
