@@ -14,8 +14,6 @@ The goal of this project was to:
 2. Learn how to preprocess images and perform object detection.
 3. Explore real-world applications, including its relevance in biomedical imaging. This hands-on project allowed me to solidify my understanding of object detection algorithms while exploring their potential use in biomedical research.
 
-
-## Step-by-Step 
 ### 1. Environment Setup
 To ensure smooth execution, I created a Python virtual environment and installed the necessary libraries, including PyTorch and torchvision. This isolated environment helped manage dependencies and avoid conflicts.
 
@@ -25,7 +23,6 @@ To ensure smooth execution, I created a Python virtual environment and installed
 - **PIL (Pillow)**: For image processing and manipulation.
 - **matplotlib**: To visualize results.
 
----
 
 ### 2. Loading the Model
 Faster R-CNN is available as a pre-trained model in the torchvision library. By setting it to evaluation mode, we ensure it doesn’t perform gradient updates, optimizing inference time.
